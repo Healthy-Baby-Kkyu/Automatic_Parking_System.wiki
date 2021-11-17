@@ -1,10 +1,9 @@
 ## Users
 
 #### 로그인
-<code>GET /login</code> : 로그인 후 사용자/관리자 정보 전달
+<code>POST /login</code> : 로그인 후 사용자/관리자 정보 전달
 
-#### 회원가입
-<code>GET /getCustomerIDs</code> : 회원가입 시, 새로운 사용자 아이디 중복 체크를 위함   
+#### 회원가입 
 <code>POST /signup</code> : 회원가입 작성 내역 전달
 
 ## Customer
