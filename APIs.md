@@ -23,7 +23,7 @@
 <code>POST /customer/EditPersonalInfo</code> : 개인 정보 변경
 
 #### 마이페이지 - 포인트 충전
-<code>GET /customer/getPersonalPoint</code> : 개인 보유 포인트       
+<code>POST /customer/getPersonalPoint</code> : 개인 보유 포인트       
 <code>POST /customer/chargePoint</code> : 충전 후 포인트
 
 ## Admin
