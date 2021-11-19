@@ -13,7 +13,7 @@
 
 #### 예약 내역
 <code>GET /customer/getPersonalResv</code> : 개인 예약 내역   
-<code>DELETE /customer/cancelResv</code> : 고객의 예약 취소 시
+<code>POST /customer/cancelResv</code> : 고객의 예약 취소 시
 
 #### 마이페이지 - 개인정보
 <code>GET /customer/getPersonalInfo</code> : 개인 정보(*)
@@ -32,11 +32,11 @@
 
 #### 고객 예약 조회
 <code>GET /admin/getCustomerResv</code> : 전체 고객 예약내역   
-<code>DELETE /admin/cancelResv</code> : 관리자가 고객의 예약 취소 시(**)
+<code>POST /admin/cancelResv</code> : 관리자가 고객의 예약 취소 시(**)
 
 #### 모니터링 페이지
 <code>GET /admin/getMonitoring</code> : 모든 주차 자리 상태 및 정보   
-<code>DELETE /admin/cancelResv</code> : 관리자가 고객의 예약 취소 시(**)   
+<code>POST /admin/cancelResv</code> : 관리자가 고객의 예약 취소 시(**)   
 <code>POST /admin/addSlot</code> : 주차 자리 추가 시 변경된 slot 정보 전달
 
 #### 주차장 접근 제어
