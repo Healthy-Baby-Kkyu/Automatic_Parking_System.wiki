@@ -4,7 +4,7 @@
 <code>POST /login</code> : 로그인 후 사용자/관리자 정보 전달
 
 #### 회원가입
-<code>GET /getCustomerIDs</code> : 회원가입 시, 새로운 사용자 아이디 중복 체크를 위함   
+<code>POST /getCustomerIDs</code> : 회원가입 시, 새로운 사용자 아이디 중복 체크를 위함   
 <code>POST /signup</code> : 회원가입 작성 내역 전달
 
 ## Customer
@@ -12,14 +12,14 @@
 <code>POST /customer/createResv</code> : 예약 등록
 
 #### 예약 내역
-<code>GET /customer/getPersonalResv</code> : 개인 예약 내역   
+<code>POST /customer/getPersonalResv</code> : 개인 예약 내역   
 <code>POST /customer/cancelResv</code> : 고객의 예약 취소 시
 
 #### 마이페이지 - 개인정보
-<code>GET /customer/getPersonalInfo</code> : 개인 정보(*)
+<code>POST /customer/getPersonalInfo</code> : 개인 정보(*)
 
 #### 마이페이지 - 개인정보 수정
-<code>GET /customer/getPersonalInfo</code> : 개인 정보(*)  
+<code>POST /customer/getPersonalInfo</code> : 개인 정보(*)  
 <code>POST /customer/EditPersonalInfo</code> : 개인 정보 변경
 
 #### 마이페이지 - 포인트 충전
