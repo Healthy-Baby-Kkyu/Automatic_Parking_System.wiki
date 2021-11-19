@@ -20,7 +20,7 @@
 
 #### 마이페이지 - 개인정보 수정
 <code>POST /customer/getPersonalInfo</code> : 개인 정보(*)  
-<code>POST /customer/EditPersonalInfo</code> : 개인 정보 변경
+<code>POST /customer/editPersonalInfo</code> : 개인 정보 변경
 
 #### 마이페이지 - 포인트 충전
 <code>POST /customer/getPersonalPoint</code> : 개인 보유 포인트       
