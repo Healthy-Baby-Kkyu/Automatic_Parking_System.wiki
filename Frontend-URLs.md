@@ -1,7 +1,7 @@
 <프론트엔드 URL>
 
-/ => 메인화면  
-/login => 로그인  
+/ => 로그인  
+/mainPage => 메인화면  
 /signUp => 회원가입  
 /introService => 서비스 소개  
 
