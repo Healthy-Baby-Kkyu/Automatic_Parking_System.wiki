@@ -43,4 +43,4 @@
 (미정)  
 
 #### 주차장 사용 통계
-<code>POST /master/statistics</code> : 사용자 통계 
+<code>GET /master/statistics</code> : 사용자 통계 
