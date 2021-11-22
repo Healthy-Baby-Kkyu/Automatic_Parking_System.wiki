@@ -35,12 +35,12 @@
 <code>POST /admin/cancelResv</code> : 관리자가 고객의 예약 취소 시(**)
 
 #### 모니터링 페이지
-<code>GET /admin/getMonitoring</code> : 모든 주차 자리 상태 및 정보   
-<code>POST /admin/cancelResv</code> : 관리자가 고객의 예약 취소 시(**)   
-<code>POST /admin/addSlot</code> : 주차 자리 추가 시 변경된 slot 정보 전달
+<code>GET /master/getMonitoring</code> : 모든 주차 자리 상태 및 정보   
+<code>POST /master/cancelResv</code> : 관리자가 고객의 예약 취소 시(**)   
+<code>POST /master/addSlot</code> : 주차 자리 추가 시 변경된 slot 정보 전달
 
 #### 주차장 접근 제어
 (미정)  
 
 #### 주차장 사용 통계
-(미정)   
+<code>POST /master/statistics</code> : 사용자 통계 
