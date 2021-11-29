@@ -9,7 +9,7 @@
 
 ## Customer
 #### 주차 예약
-<code>POST /customer/getAlreadyReserved</code> : 사용자가 선택한 시간대에 이미 예약된 목록
+<code>POST /customer/getAlreadyReserved</code> : 사용자가 선택한 시간대에 이미 예약된 목록  
 <code>POST /customer/createResv</code> : 예약 등록
 
 #### 예약 내역
