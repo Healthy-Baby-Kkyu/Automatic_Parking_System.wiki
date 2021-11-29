@@ -9,6 +9,7 @@
 
 ## Customer
 #### 주차 예약
+<code>POST /customer/getAlreadyReserved</code> : 사용자가 선택한 시간대에 이미 예약된 목록
 <code>POST /customer/createResv</code> : 예약 등록
 
 #### 예약 내역
@@ -28,11 +29,11 @@
 
 ## Admin
 #### 고객 정보 조회
-<code>GET /admin/getCustomerInfos</code> : 전체 고객 정보
+<code>GET /master/getCustomerInfos</code> : 전체 고객 정보
 
 #### 고객 예약 조회
-<code>GET /admin/getCustomerResv</code> : 전체 고객 예약내역   
-<code>POST /admin/cancelResv</code> : 관리자가 고객의 예약 취소 시(**)
+<code>GET /master/getCustomerResv</code> : 전체 고객 예약내역   
+<code>POST /master/cancelResv</code> : 관리자가 고객의 예약 취소 시(**)
 
 #### 모니터링 페이지
 <code>GET /master/getMonitoring</code> : 모든 주차 자리 상태 및 정보   
