@@ -40,7 +40,7 @@
 <code>POST /master/addSlot</code> : 주차 자리 추가 시 변경된 slot 정보 전달
 
 #### 주차장 접근 제어
-(미정)  
+<code>POST /master/checkCar</code> : 예약된 차량인지 확인
 
 #### 주차장 사용 통계
 <code>GET /master/statistics</code> : 사용자 통계 
