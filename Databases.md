@@ -9,5 +9,4 @@
 ![image](https://user-images.githubusercontent.com/70890638/141649908-acb7ce75-6eb7-49ed-9121-143c5d8925c1.png)
 
 ### parking_slot
-![image](https://user-images.githubusercontent.com/70890638/141649978-8777ea78-1b99-447d-b305-09072325162b.png)
-
+![image](https://user-images.githubusercontent.com/70890638/143857098-0a0e097a-8848-47f2-b3b0-3dc0c96e86eb.png)
